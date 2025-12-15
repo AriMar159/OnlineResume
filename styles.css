@@ -1,0 +1,61 @@
+@import url(https://fonts.googleapis.com/css2?family=Vend+Sans:ital,wght@0,300..700;1,300..700&display=swap);
+*
+{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Vend Sans", sans-serif
+}
+.container
+{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    background-color: #f0f0f0;
+    flex-direction: row;
+
+}
+.section1 {
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+    padding: 20px;
+    flex-wrap: wrap;
+}
+
+.section1 .info {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+}
+
+.section1 img.box1,
+.box3 {
+    width: auto;
+    height: auto; /* remove large fixed height so element flows naturally */
+    margin: 8px 10px 8px 40px; /* smaller top/bottom spacing */
+}
+
+h1 {
+  margin: 0 0 8px 0;
+  font-size: 2rem;
+}
+
+.box2 {
+    margin: 0;
+    width: auto;
+}
+.box3{
+    width:auto;
+    height: 300px;
+    margin: 20px 10px 10px 40px;
+}
+h2 {
+  margin: 40px;
+  margin-top: -150px;
+}
+.box4{
+    width: auto;
+    height: 300px;
+    margin: 20px 10px 10px 40px;
+}
