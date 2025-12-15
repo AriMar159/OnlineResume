@@ -30,10 +30,11 @@
 }
 
 .section1 img.box1,
-.box3 {
-    width: auto;
-    height: auto; /* remove large fixed height so element flows naturally */
-    margin: 8px 10px 8px 40px; /* smaller top/bottom spacing */
+.box1 {
+    width: 200px;
+    height: auto;
+    border-radius: 4px;
+    margin-bottom: -500px
 }
 
 h1 {
@@ -57,5 +58,20 @@ h2 {
 .box4{
     width: auto;
     height: 300px;
-    margin: 20px 10px 10px 40px;
+    margin: 0px 10px 10px 40px;
+}
+.box5{
+    width: auto;
+    height: 300px;
+    margin: 0px 10px 10px 40px;
+}
+.programming {
+    margin-top: -350px;
+    margin-left: 500px;
+}
+.progress {
+    background-color: #4caf50;
+    margin-left: 490px;
+    color: white;
+    max-width: 300px;
 }
